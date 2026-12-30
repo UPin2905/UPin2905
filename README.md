@@ -20,5 +20,3 @@ Software Engineer from Viet Nam. I build desktop apps, Python tools, and interfa
 <p align="center">
   <img height="52" src="https://skillicons.dev/icons?i=cs,dotnet,python,mysql,react,ts,git,github,vscode&theme=dark" alt="Tech stack" />
 </p>
-
-<p align="center"><i>Code is poetry, AI is the muse.</i></p>
