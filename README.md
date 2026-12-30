@@ -21,17 +21,4 @@ Software Engineer from Viet Nam. I build desktop apps, Python tools, and interfa
   <img height="52" src="https://skillicons.dev/icons?i=cs,dotnet,python,mysql,react,ts,git,github,vscode&theme=dark" alt="Tech stack" />
 </p>
 
-### 📊 GitHub Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=UPin2905&show_icons=true&include_all_commits=true&custom_title=GitHub%20Stats&bg_color=00000000&border_color=30363D&title_color=38BDF8&icon_color=D97757&text_color=E8E2D9" />
-    <img width="49%" src="https://github-stats-extended.vercel.app/api?username=UPin2905&show_icons=true&include_all_commits=true&custom_title=GitHub%20Stats&bg_color=00000000&border_color=D0D7DE&title_color=0969DA&icon_color=D97757&text_color=1F2328" alt="GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=UPin2905&background=00000000&border=30363D&stroke=30363D&ring=D97757&fire=D97757&currStreakNum=E8E2D9&sideNums=E8E2D9&currStreakLabel=38BDF8&sideLabels=AFBCCD&dates=AFBCCD" />
-    <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=UPin2905&background=00000000&border=D0D7DE&stroke=D0D7DE&ring=D97757&fire=D97757&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=57606A&dates=57606A" alt="GitHub streak" />
-  </picture>
-</p>
-
 <p align="center"><i>Code is poetry, AI is the muse.</i></p>
