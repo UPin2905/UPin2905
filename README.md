@@ -24,8 +24,8 @@ Software Engineer from Viet Nam. I build desktop apps, Python tools, and interfa
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=UPin2905&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=D97757&text_color=E8E2D9" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=UPin2905&theme=tokyonight&hide_border=true&background=0D1117&ring=D97757&fire=D97757&currStreakLabel=38BDF8" alt="GitHub streak" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=UPin2905&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=D97757&text_color=E8E2D9" alt="GitHub stats" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=UPin2905&theme=tokyonight&hide_border=true&background=0D1117&ring=D97757&fire=D97757&currStreakLabel=38BDF8" alt="GitHub streak" />
 </p>
 
 <p align="center"><i>Code is poetry, AI is the muse.</i></p>
