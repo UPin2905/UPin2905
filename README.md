@@ -15,10 +15,6 @@ Software Engineer from Viet Nam. I build desktop apps, Python tools, and interfa
 - 🐍 Backend & automation: **Python · MySQL**
 - 🎨 Into UI systems, liquid glass, and clean interaction design
 
-<p align="center">
-  <img src="assets/featured.svg" alt="React Style Lab — 77 controls, 15 charts, liquid glass design system" width="100%" />
-</p>
-
 ### 🛠️ Tech Stack
 
 <p align="center">
